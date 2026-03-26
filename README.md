@@ -14,7 +14,6 @@ Projeto de automação de testes para a funcionalidade de busca do [Blog do Agi]
 - [Como executar os testes](#como-executar-os-testes)
 - [Estrutura do projeto](#estrutura-do-projeto)
 - [Decisões técnicas](#decisões-técnicas)
-- [Melhorias futuras](#melhorias-futuras)
 
 ---
 
@@ -220,15 +219,3 @@ A configuração inclui Chromium, Firefox, WebKit e Chrome Mobile. Bugs de rende
 `screenshot: 'only-on-failure'` e `video: 'on-first-retry'` garantem evidências de debugging sem overhead em execuções normais.
 
 ---
-
-## Melhorias futuras
-
-| Melhoria | Justificativa |
-|---------|--------------|
-| Testes de acessibilidade (`@axe-core/playwright`) | Garantir que o overlay de busca é navegável por teclado e leitores de tela |
-| Testes de performance (`page.metrics()`) | Medir impacto do carregamento da página de resultados no LCP/FID |
-| Mock de API WordPress (`page.route`) | Isolar testes do backend para execução offline e cenários controlados |
-| Testes de paginação | Validar que a navegação entre páginas de resultado funciona corretamente |
-| Testes de SEO básico | Verificar `<title>` e meta description na página de resultados |
-| Visual regression com `toHaveScreenshot` | Detectar regressões visuais no componente de busca |
-| Relatório integrado ao Slack/Teams | Notificação automática de falhas para o time de QA |
